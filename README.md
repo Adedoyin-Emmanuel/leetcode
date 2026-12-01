@@ -63,3 +63,4 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 3947 | [Maximum Number of Items From Sale II](https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/) | Medium | Array | [Code](medium/3947-maximum-number-of-items-from-sale-ii/maximum-number-of-items-from-sale-ii.ts) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Union-Find | [Code](hard/2076-process-restricted-friend-requests/process-restricted-friend-requests.ts) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | Array | [Code](medium/1357-apply-discount-every-n-orders/apply-discount-every-n-orders.ts) |
+| 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | Math | [Code](medium/1201-ugly-number-iii/ugly-number-iii.ts) |
