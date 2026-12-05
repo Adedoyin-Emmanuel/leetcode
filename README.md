@@ -66,3 +66,4 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | Math | [Code](medium/1201-ugly-number-iii/ugly-number-iii.ts) |
 | 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | Array | [Code](medium/1202-smallest-string-with-swaps/smallest-string-with-swaps.ts) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | Two Pointers | [Code](easy/3884-first-matching-character-from-both-ends/first-matching-character-from-both-ends.ts) |
+| 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | String | [Code](medium/3561-resulting-string-after-adjacent-removals/resulting-string-after-adjacent-removals.ts) |
