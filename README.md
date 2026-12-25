@@ -83,3 +83,4 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | Hash Table | [Code](easy/3545-minimum-deletions-for-at-most-k-distinct-characters/minimum-deletions-for-at-most-k-distinct-characters.ts) |
 | 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard | Hash Table | [Code](hard/2262-total-appeal-of-a-string/total-appeal-of-a-string.ts) |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | Math | [Code](medium/0319-bulb-switcher/bulb-switcher.ts) |
+| 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | Math | [Code](medium/0672-bulb-switcher-ii/bulb-switcher-ii.ts) |
