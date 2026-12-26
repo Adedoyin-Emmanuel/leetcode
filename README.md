@@ -84,3 +84,4 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 2262 | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard | Hash Table | [Code](hard/2262-total-appeal-of-a-string/total-appeal-of-a-string.ts) |
 | 319 | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | Medium | Math | [Code](medium/0319-bulb-switcher/bulb-switcher.ts) |
 | 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | Math | [Code](medium/0672-bulb-switcher-ii/bulb-switcher-ii.ts) |
+| 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | Array | [Code](easy/3842-toggle-light-bulbs/toggle-light-bulbs.ts) |
