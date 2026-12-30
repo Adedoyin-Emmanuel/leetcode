@@ -86,3 +86,4 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | 672 | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | Math | [Code](medium/0672-bulb-switcher-ii/bulb-switcher-ii.ts) |
 | 3842 | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | Array | [Code](easy/3842-toggle-light-bulbs/toggle-light-bulbs.ts) |
 | 3894 | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | Easy | Math | [Code](easy/3894-traffic-signal-color/traffic-signal-color.ts) |
+| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Array | [Code](easy/2053-kth-distinct-string-in-an-array/kth-distinct-string-in-an-array.ts) |
